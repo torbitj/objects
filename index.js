@@ -15,3 +15,5 @@ const displayDessertName = (dessertArray) => {
     console.log(dessertName);
   }
 }
+
+displayDessertName(desserts);

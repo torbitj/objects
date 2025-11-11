@@ -1,10 +1,10 @@
 const desserts = [{
   name: `ice cream`,
-  price: `$8`
+  price: `$3`
 }, {
   name: `cherry pie`,
-  price: `$8`
+  price: `$6`
   }, {
   name: `blueberry cheesecake`,
-  price: `$8`
+  price: `$12`
 }]
